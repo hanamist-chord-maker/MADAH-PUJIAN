@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Pengisi Prompt Lirik</title>
+<meta name="claude:search" content="Formulir untuk mengisi judul lagu, pencipta, dan lirik ke dalam prompt video lirik bergaya kaligrafi kerajaan, lalu menyalinnya dengan satu tombol.">
+<link href="https://fonts.googleapis.com/css2?family=Pinyon+Script&family=EB+Garamond:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#e9dfc6;--paper:#f7f0dc;--ink:#3b2616;--line:#a88b5c;--seal:#7a2e22;--on:#fdf6e3;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#1f170f;--paper:#2c2117;--ink:#efe2c4;--line:#80683f;--seal:#b4533f;--on:#fff8e8}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#1f170f;--paper:#2c2117;--ink:#efe2c4;--line:#80683f;--seal:#b4533f;--on:#fff8e8}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:18px/1.5 'EB Garamond',Georgia,serif}
+main{max-width:640px;margin:auto;padding:16px}
+h1{font:400 46px/1.1 'Pinyon Script',cursive;text-align:center;margin:12px 0 20px}
+label{display:block;font-weight:600;margin:14px 0 4px}
+input,textarea{width:100%;font:inherit;color:var(--ink);background:var(--paper);border:1px solid var(--line);border-radius:3px;padding:10px}
+textarea{min-height:220px;resize:vertical}
+button{font:600 19px 'EB Garamond',Georgia,serif;border-radius:3px;padding:12px;cursor:pointer;width:100%;margin-top:14px}
+#salin{background:var(--seal);color:var(--on);border:0}
+#hapus{background:transparent;color:var(--ink);border:1px solid var(--line)}
+#status{text-align:center;min-height:1.5em;margin:8px 0}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;font:16px/1.5 'EB Garamond',Georgia,serif;background:var(--paper);border:3px double var(--line);padding:14px;max-height:60vh;overflow:auto}
+</style>
+</head>
+<body>
+<main>
+<h1>Pengisi Prompt Lirik</h1>
+<label for="j">Judul lagu</label><input id="j">
+<label for="p">Pencipta</label><input id="p">
+<label for="l">Lirik</label><textarea id="l" placeholder="Tempel lirik lengkap di sini"></textarea>
+<button id="salin">Salin prompt</button>
+<div id="status" role="status"></div>
+<button id="hapus">Kosongkan isian</button>
+<h2>Hasil prompt</h2>
+<pre id="out"></pre>
+</main>
+<script type="text/plain" id="tpl">Buatkan video Royal Vintage Calligraphy dengan ukuran 720 x 1280 Render dan kirim mp4 nya
+
+PROJECT: ROYAL VINTAGE CALLIGRAPHY LYRIC VIDEO
+
+1. JUDUL LAGU
+
+{{JUDUL}}
+
+Pencipta: {{PENCIPTA}}
+
+Buat sebuah video lirik musik dengan konsep ROYAL VINTAGE CALLIGRAPHY, terinspirasi dari surat-surat kerajaan Eropa abad ke-18 dan ke-19.
+
+Video harus terlihat klasik, anggun, sakral, puitis, dan elegan seperti manuskrip kuno yang ditulis menggunakan pena bulu bangsawan Eropa.
+
+2. BACKGROUND / LATAR BELAKANG
+
+Gunakan latar belakang berupa kertas perkamen tua (aged parchment paper).
+
+Karakteristik:
+
+- Warna kuning gading, ivory, antique beige, dan sedikit cokelat muda.
+- Tekstur serat kertas terlihat alami.
+- Noda usia yang sangat halus.
+- Bagian tepi kertas sedikit lebih gelap.
+- Pencahayaan hangat dan lembut.
+- Bayangan tipis memberikan kesan kertas asli.
+
+3. TIPOGRAFI / FONT
+
+Gunakan jenis huruf sambung (calligraphy script) khas bangsawan Eropa abad ke-18 dan ke-19.
+
+Referensi gaya font:
+
+- Bickham Script Pro.
+- Edwardian Script ITC.
+- Great Vibes.
+- Pinyon Script.
+- Royal Copperplate.
+- English Roundhand.
+
+Karakter tulisan:
+
+- Huruf sambung yang anggun.
+- Memiliki lengkungan dan ekor huruf yang indah.
+- Ketebalan garis bervariasi seperti hasil goresan pena bulu.
+- Warna tinta cokelat tua atau hitam kecokelatan.
+- Tetap mudah dibaca.
+
+4. ANIMASI PENULISAN KALIGRAFI
+
+Tampilkan lirik seolah-olah sedang ditulis langsung menggunakan pena bulu (quill pen).
+
+Ketentuan:
+
+- Huruf muncul secara bertahap mengikuti arah goresan pena.
+- Setiap kata terlihat seperti benar-benar ditulis tangan.
+- Garis tulisan muncul secara halus dan natural.
+- Jangan menampilkan seluruh lirik sekaligus.
+- Berikan jeda yang cukup agar penonton dapat membaca setiap baris.
+- Perpindahan antarbaris berlangsung lembut.
+
+Hindari animasi mesin tik atau karaoke biasa.
+
+5. LIRIK LAGU
+
+{{LIRIK}}
+
+Ketentuan:
+
+- Gunakan lirik persis seperti yang diberikan.
+- Jangan mengubah satu kata pun.
+- Jangan mengurangi atau menambahkan lirik.
+- Pertahankan ejaan, tanda baca, dan urutan bait.
+- Pastikan seluruh lirik ditampilkan.
+
+6. AUDIO DAN SINKRONISASI LIRIK
+
+Gunakan file audio yang saya lampirkan sebagai audio utama video.
+
+Ketentuan:
+
+- Analisis keseluruhan audio yang terlampir.
+- Sesuaikan seluruh lirik dengan audio secara tepat.
+- Sinkronkan kemunculan setiap baris lirik dengan bagian vokal yang dinyanyikan.
+- Tampilkan lirik tepat ketika mulai dinyanyikan.
+- Sesuaikan durasi animasi penulisan dengan tempo dan panjang pengucapan.
+- Pertahankan jeda sesuai jeda musik dan vokal.
+- Jangan menampilkan lirik terlalu cepat atau terlambat.
+- Pastikan audio berjalan utuh dari awal hingga akhir.
+
+Audio terlampir menjadi acuan utama sinkronisasi. Jangan menggunakan perkiraan tempo atau durasi secara asal.
+
+7. TRANSISI DAN PERGANTIAN HALAMAN
+
+Gunakan transisi seperti halaman manuskrip kerajaan.
+
+Pilihan efek:
+
+- Fade in lembut.
+- Fade out perlahan.
+- Pergerakan halaman yang sangat halus.
+- Efek tinta yang muncul secara alami.
+- Pergantian halaman seperti membuka lembaran surat kuno.
+
+8. ORNAMEN DAN ESTETIKA
+
+Tambahkan ornamen klasik secara minimalis:
+
+- Hiasan floral Victorian di sudut halaman.
+- Garis dekoratif tipis.
+- Ornamen ukiran khas manuskrip Eropa.
+- Huruf kapital awal (drop cap).
+- Bingkai tipis bergaya kerajaan.
+
+Jangan sampai ornamen mengganggu keterbacaan lirik.
+
+Hindari:
+
+- Percikan atau sparkles.
+- Efek ledakan dekoratif.
+- Garis-garis pancaran.
+- Ornamen berlebihan.
+- Warna neon.
+- Gaya anime atau kartun.
+- Elemen futuristik.
+
+9. WATERMARK MADAH PUJIAN
+
+Tambahkan watermark bertuliskan:
+
+MADAH PUJIAN
+
+Ketentuan:
+
+- Tulisan harus persis MADAH PUJIAN.
+- Gunakan font serif klasik atau kaligrafi elegan.
+- Warna cokelat tua atau sepia.
+- Transparansi halus tetapi tetap terbaca.
+- Letakkan di bagian bawah video atau sudut bawah halaman.
+- Ukuran proporsional dan tidak menutupi lirik.
+- Tampilkan secara konsisten sepanjang video.
+
+Jangan menambahkan branding atau logo lain.
+
+10. PENUTUP VIDEO
+
+Setelah seluruh lirik selesai ditampilkan, tampilkan halaman penutup bergaya manuskrip kerajaan.
+
+Tampilkan:
+
+{{JUDUL}}
+
+Ciptaan: {{PENCIPTA}}
+
+Tambahkan watermark MADAH PUJIAN.
+
+Gunakan komposisi tipografi elegan dengan latar perkamen yang sama. Akhiri menggunakan fade out perlahan.
+
+11. FITUR APLIKASI
+
+Jika video dibuat melalui aplikasi berbasis HTML, CSS, dan JavaScript, sediakan:
+
+- Preview video secara langsung.
+- Pengaturan ukuran tulisan.
+- Pengaturan kecepatan animasi penulisan.
+- Pengaturan durasi jeda antarlirik.
+- Pengaturan warna tinta.
+- Pengaturan tampilan perkamen.
+- Tombol Render Video.
+- Tombol Download MP4.
+
+Semua fitur harus berfungsi.
+
+12. FORMAT DAN EKSPOR VIDEO
+
+Ukuran render utama: 720 × 1280 piksel (portrait).
+
+Format hasil akhir:
+
+- MP4.
+- Rasio aspek 9:16.
+- Resolusi tajam dan teks terbaca.
+- Animasi halus.
+- Tidak ada elemen yang terpotong.
+- Audio tersinkronisasi dengan lirik.
+- Watermark MADAH PUJIAN terlihat.
+
+13. KETENTUAN TEKNIS
+
+Gunakan:
+
+- HTML untuk struktur.
+- CSS untuk desain dan animasi.
+- JavaScript untuk pengaturan waktu, animasi tulisan, sinkronisasi audio, dan proses render.
+
+Pastikan video dapat dirender sampai selesai, seluruh lirik tampil sesuai urutan, audio tidak terpotong, dan hasil akhir dapat diekspor menjadi MP4.
+
+14. HASIL AKHIR YANG DIHARAPKAN
+
+Hasil akhir harus terlihat seperti surat atau manuskrip kerajaan Eropa abad ke-18 dan ke-19 yang hidup kembali melalui animasi tulisan tangan.
+
+Suasana keseluruhan:
+
+- Klasik.
+- Anggun.
+- Sakral.
+- Tenang.
+- Puitis.
+- Aristokratik.
+- Elegan.
+
+Prioritaskan keindahan kaligrafi, tekstur kertas tua, dan kenyamanan membaca lirik.
+
+Hasil akhir wajib berupa video MP4 yang sudah selesai dirender, bukan hanya kode HTML atau preview.</script>
+<script>
+const $=id=>document.getElementById(id), ids=['j','p','l'], tpl=$('tpl').textContent;
+try{const d=JSON.parse(localStorage.getItem('isian'))||{};ids.forEach(i=>$(i).value=d[i]||'')}catch(e){}
+function isi(){
+  const nilai={'{{JUDUL}}':$('j').value.trim()||'[ JUDUL LAGU ]','{{PENCIPTA}}':$('p').value.trim()||'[ NAMA PENCIPTA ]','{{LIRIK}}':$('l').value.trim()||'[ LIRIK ]'};
+  $('out').textContent=tpl.replace(/\{\{(JUDUL|PENCIPTA|LIRIK)\}\}/g,m=>nilai[m]);
+  try{localStorage.setItem('isian',JSON.stringify(Object.fromEntries(ids.map(i=>[i,$(i).value]))))}catch(e){}
+  $('status').textContent='';
+}
+ids.forEach(i=>$(i).addEventListener('input',isi));
+$('salin').onclick=async()=>{
+  const kosong=ids.some(i=>!$(i).value.trim());
+  let ok=false;
+  try{await navigator.clipboard.writeText($('out').textContent);ok=true}catch(e){
+    const r=document.createRange();r.selectNodeContents($('out'));
+    const s=getSelection();s.removeAllRanges();s.addRange(r);
+    try{ok=document.execCommand('copy')}catch(x){}
+  }
+  $('status').textContent=ok?(kosong?'Tersalin, tetapi masih ada kolom yang kosong.':'Prompt tersalin.'):'Gagal menyalin. Tekan lama teks hasil, lalu pilih Salin.';
+};
+$('hapus').onclick=()=>{ids.forEach(i=>$(i).value='');isi()};
+isi();
+</script>
+</body>
+</html>
